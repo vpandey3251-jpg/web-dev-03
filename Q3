@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 80px 180px 120px 80px;
+            gap: 15px;
+            max-width: 1000px;
+            margin: auto;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        .grid-item {
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header {
+            grid-column: 1 / 4;
+            background-color: #dcebff;
+            color: #1e3a5f;
+        }
+
+        .sidebar {
+            grid-column: 1 / 2;
+            background-color: #fce4e4;
+            color: #6b2424;
+        }
+
+        .main-content {
+            grid-column: 2 / 4;
+            background-color: #e2f3e5;
+            color: #1f5429;
+        }
+
+        .box-1 {
+            background-color: #fdf0d5;
+            color: #6e470b;
+        }
+
+        .box-2 {
+            background-color: #ece2fc;
+            color: #462873;
+        }
+
+        .box-3 {
+            background-color: #dcf3f3;
+            color: #175c5c;
+        }
+
+        .footer {
+            grid-column: 1 / 4;
+            background-color: #e6e8ec;
+            color: #333840;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Grid Layout</h2>
+    <div class="grid-container">
+        <div class="grid-item header">Header</div>
+        <div class="grid-item sidebar">Sidebar</div>
+        <div class="grid-item main-content">Main Content</div>
+        <div class="grid-item box-1">Box 1</div>
+        <div class="grid-item box-2">Box 2</div>
+        <div class="grid-item box-3">Box 3</div>
+        <div class="grid-item footer">Footer</div>
+    </div>
+
+</body>
+</html>
