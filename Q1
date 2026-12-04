@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .main-container {
+            width: 80%;
+            min-height: 80vh;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-card {
+            width: 25rem;
+            background-color: #fafafa;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .profile-card img {
+            width: 30%;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+
+        .profile-card h1 {
+            font-size: 2rem;
+            margin: 0.5rem 0;
+            color: #333;
+        }
+
+        .profile-card p {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-card button {
+            padding: 0.8em 1.5em;
+            font-size: 1em;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .profile-card button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="profile-card">
+            <img src="https://via.placeholder.com/150" alt="User Avatar">
+            <h1>Rohan Verma</h1>
+            <p>Frontend Developer & UI Designer. Building clean user interfaces with modern CSS.</p>
+            <button onclick="alert('Profile Edit Mode Activated!')">Edit Profile</button>
+        </div>
+    </div>
+
+</body>
+</html>
