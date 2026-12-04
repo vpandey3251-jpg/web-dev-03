@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: 600;
+        }
+
+        body {
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        .flex-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .box {
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+
+        .header {
+            background-color: #dcebff;
+            color: #1e3a5f;
+            height: 80px;
+        }
+
+        .middle-section {
+            display: flex;
+            gap: 15px;
+            min-height: 250px;
+        }
+
+        .sidebar {
+            background-color: #fce4e4;
+            color: #6b2424;
+            flex: 1;
+        }
+
+        .content-column {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            flex: 3;
+        }
+
+        .content-1 {
+            background-color: #e2f3e5;
+            color: #1f5429;
+            flex: 1;
+        }
+
+        .content-2 {
+            background-color: #fdf0d5;
+            color: #6e470b;
+            flex: 1;
+        }
+
+        .footer {
+            background-color: #ece2fc;
+            color: #462873;
+            height: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flex-wrapper">
+        <div class="box header">Header</div>
+        
+        <div class="middle-section">
+            <div class="box sidebar">Sidebar</div>
+            <div class="content-column">
+                <div class="box content-1">Content 1</div>
+                <div class="box content-2">Content 2</div>
+            </div>
+        </div>
+
+        <div class="box footer">Footer</div>
+    </div>
+
+</body>
+</html>
